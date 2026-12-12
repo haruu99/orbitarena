@@ -1,0 +1,8 @@
+:root{--ink:#0b0e1c;--bone:#e9ecf4;--accent:#ff7a2f}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--bone);font:17px/1.6 -apple-system,"Helvetica Neue",Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:64px 24px 96px}
+img.mark{width:120px;height:120px;border-radius:50%;display:block;margin-bottom:28px}
+h1{font-size:56px;line-height:1;letter-spacing:-0.04em;margin:0 0 12px;font-weight:900}
+h2{font-size:20px;margin:36px 0 8px}
+a{color:var(--accent)}p,li{color:#d6dbe8}
+footer{margin-top:56px;font-size:14px;color:#9aa3b8}footer a{margin-right:18px}
